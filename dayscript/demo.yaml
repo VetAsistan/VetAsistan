@@ -3,6 +3,7 @@ flow:
   - navigate: { route: search }
   - assert_visible: { id: welcome }
   - assert_visible: { id: species }
+  - screenshot: home
   - input: { id: question, text: "Kedilerde akut böbrek hasarı" }
   - input: { id: keywords, text: "acute kidney injury" }
   - assert_text: { id: keywords, text: "acute kidney injury" }

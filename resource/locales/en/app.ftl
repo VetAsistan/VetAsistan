@@ -1,6 +1,7 @@
 # SPDX-License-Identifier: GPL-2.0-or-later
 app_title = VetAsistan
 nav_search = Research
+nav_settings = Settings
 nav_sources = Sources
 welcome = Veterinary literature
 intro = Search peer-reviewed cat and dog research. Free PubMed literature access, without a subscription.

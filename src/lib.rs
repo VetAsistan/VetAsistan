@@ -17,6 +17,7 @@ day::routes! {
 
 pub fn root() -> impl Piece {
     let prefs = Preferences::new()
+        .title(res::str::nav_settings())
         .about(About::from_manifest().website("https://appfair.org"))
         .group(general_group(res::locales::ALL))
         .provider(&day_piece_appfair::APP_FAIR)
@@ -38,6 +39,22 @@ pub fn root() -> impl Piece {
         .id(day::id!(nav))
 }
 
+// Keep the heading outside the scroll view. UIKit can then lay the two-child
+// page inside the actual safe area instead of drawing a scroll-root header
+// under the notch/status bar. The body independently scrolls above the tab bar.
+fn safe_page(header: impl Piece, body: impl Piece) -> impl Piece {
+    column((
+        header
+            .padding(Insets::horizontal(Space::L.points()))
+            .padding(Insets::top(Space::M.points()))
+            .grow(Dimension::Width),
+        scroll(body).grow(Dimension::Both),
+    ))
+    .align(HAlign::Leading)
+    .spacing(0.0)
+    .grow(Dimension::Both)
+}
+
 fn search_page() -> impl Piece {
     let species = Signal::new(Species::Cat);
     let question = Signal::new(String::new());
@@ -55,12 +72,12 @@ fn search_page() -> impl Piece {
         (Species::Both, res::str::both()),
         (Species::Other, res::str::other()),
     ];
-    scroll(
+    safe_page(
+        label(res::str::welcome())
+            .font(Font::Title2)
+            .a11y(|a| a.role(Role::Heading(1)))
+            .id(day::id!(welcome)),
         column((
-            label(res::str::welcome())
-                .font(Font::LargeTitle)
-                .a11y(|a| a.role(Role::Heading(1)))
-                .id(day::id!(welcome)),
             label(res::str::intro()).secondary(),
             label(res::str::privacy_warning()).font(Font::Footnote),
             picker(species, options).segmented().id(day::id!(species)),
@@ -194,11 +211,12 @@ fn search_page() -> impl Piece {
 }
 
 fn sources() -> impl Piece {
-    scroll(
+    safe_page(
+        label(res::str::nav_sources())
+            .font(Font::Title2)
+            .a11y(|a| a.role(Role::Heading(1)))
+            .id(day::id!(sources_title)),
         column((
-            label(res::str::nav_sources())
-                .font(Font::LargeTitle)
-                .id(day::id!(sources_title)),
             label(res::str::source_intro()),
             button("PubMed").action(|| open_link("https://pubmed.ncbi.nlm.nih.gov/")),
             button("MSD Veterinary Manual").action(|| open_link("https://www.msdvetmanual.com/")),

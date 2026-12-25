@@ -1,6 +1,7 @@
 # SPDX-License-Identifier: GPL-2.0-or-later
 app_title = VetAsistan
 nav_search = Araştır
+nav_settings = Ayarlar
 nav_sources = Kaynaklar
 welcome = Veteriner literatürü
 intro = Kedi ve köpekler için hakemli araştırmaları bulun. PubMed literatürüne aboneliksiz erişim.

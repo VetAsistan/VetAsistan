@@ -5,7 +5,7 @@ schema = 1
 [app]
 id = "org.vetasistan.app"
 title = "VetAsistan"
-build = 2
+build = 3
 targets = ["ios-uikit", "web-dom"]
 
 # The window's size and minimum size in points, for every platform with resizable windows.
