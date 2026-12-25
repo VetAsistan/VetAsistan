@@ -1,0 +1,2 @@
+# Privacy
+VetAsistan does not use advertising, analytics, tracking, accounts or patient records. User-entered search keywords are sent to Europe PMC when Search is tapped. The optional AI feature sends a research topic and public abstracts to Google only after explicit consent with the user's own API key. The key is kept in memory only. Do not enter identifiable patient or owner information. External links follow the site's privacy policy.

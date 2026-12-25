@@ -1,0 +1,12 @@
+flow:
+  - wait_for: { id: nav }
+  - navigate: { route: search }
+  - assert_visible: { id: welcome }
+  - assert_visible: { id: species }
+  - input: { id: question, text: "Kedilerde akut böbrek hasarı" }
+  - input: { id: keywords, text: "acute kidney injury" }
+  - assert_text: { id: keywords, text: "acute kidney injury" }
+  - screenshot: research
+  - navigate: { route: sources }
+  - wait_for: { id: sources_title }
+  - screenshot: sources

@@ -1,0 +1,23 @@
+[storefront.submission-info]
+review-notes = "VetAsistan is a literature-search and reference tool for veterinarians. Search by species and English keywords. The optional AI abstracts summary requires an independently supplied Google Free Tier API key; PubMed search works without an account. It does not diagnose or prescribe. No tracking, ads, paid features or patient records."
+[storefront.ios-uikit.apple-app-store.submission-info]
+apple-category = "REFERENCE"
+[storefront.metadata]
+name = "VetAsistan"
+subtitle = "Veterinary literature search"
+short = "Search and read veterinary literature by species."
+description = "Research veterinary literature by species through Europe PMC and PubMed, and open leading professional guideline resources. Optional Turkish AI-assisted literature summaries require your own free-tier Google AI Studio key, with billing disabled. No subscription, advertising, or patient record storage. A reference and research tool for veterinarians, not a diagnostic or prescribing device."
+keywords = ["veterinary","literature","pubmed","cats","dogs","research","app fair"]
+release-notes = "Initial release: species-based veterinary literature search and reference sources."
+privacy-url = "https://github.com/VetAsistan/VetAsistan/blob/main/PRIVACY.md"
+support-url = "https://github.com/VetAsistan/VetAsistan/issues"
+[storefront.metadata.tr]
+subtitle = "Veteriner literatür arama"
+short = "Türe göre veteriner literatürünü araştırın."
+description = "Europe PMC ve PubMed aracılığıyla türe göre veteriner literatürüne ve mesleki kılavuzlara erişin. İsteğe bağlı Türkçe yapay zekâ literatür özeti, faturalandırması kapalı ücretsiz Google AI Studio anahtarınızı gerektirir. Reklam, abonelik veya hasta kaydı yoktur. Veteriner hekimlere yönelik referans ve araştırma aracıdır; tanı veya reçete cihazı değildir."
+release-notes = "İlk sürüm: türe göre veteriner literatürü ve kaynak bağlantıları."
+[storefront.ios-uikit.apple-app-store.screenshots]
+iphone = ["research", "sources"]
+ipad = ["research", "sources"]
+[storefront.ios-uikit.screenshots]
+default = ["research", "sources"]
